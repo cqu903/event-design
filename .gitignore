@@ -1,0 +1,5 @@
+# Remember plugin buffer (session state, not project content)
+.remember/
+
+# OS
+.DS_Store
